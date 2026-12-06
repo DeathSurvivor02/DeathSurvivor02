@@ -51,7 +51,7 @@
 ## Contribution Graph
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=DeathSurvivor02&bg_color=0c0e13&color=60a5fa&line=2563eb&point=fb7185&area=true&area_color=2563eb&hide_border=true" alt="Contribution Activity Graph" />
+  <img src="./assets/activity-graph.svg" alt="Contribution Activity Graph" />
 </div>
 
 ---
