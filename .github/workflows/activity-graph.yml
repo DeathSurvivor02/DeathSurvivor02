@@ -13,12 +13,12 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
       - name: Setup Node.js
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v5
         with:
-          node-version: '20'
+          node-version: '24'
 
       - name: Generate activity graph SVG
         env:
@@ -26,14 +26,17 @@ jobs:
           GITHUB_USER: ${{ github.repository_owner }}
         run: node .github/scripts/generate-activity-graph.mjs
 
-      - name: Commit and push updated SVG
+      - name: Publish SVG to the output branch
+        # main is protected (changes need a pull request), so the graph lives
+        # on its own branch that the README reads from.
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          cp assets/activity-graph.svg "$RUNNER_TEMP/activity-graph.svg"
+          git checkout --orphan output
+          git rm -rq --cached .
+          mkdir -p assets
+          cp "$RUNNER_TEMP/activity-graph.svg" assets/activity-graph.svg
           git add assets/activity-graph.svg
-          if ! git diff --cached --quiet; then
-            git commit -m "chore: update contribution activity graph"
-            git push
-          else
-            echo "No changes to commit."
-          fi
+          git commit -qm "chore: update contribution activity graph"
+          git push --force origin output
