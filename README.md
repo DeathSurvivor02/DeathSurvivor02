@@ -51,7 +51,7 @@
 ## Contribution Graph
 
 <div align="center">
-  <img src="./assets/activity-graph.svg" alt="Contribution Activity Graph" />
+  <img src="https://raw.githubusercontent.com/DeathSurvivor02/DeathSurvivor02/output/assets/activity-graph.svg" alt="Contribution Activity Graph" />
 </div>
 
 ---
