@@ -34,7 +34,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           cp assets/activity-graph.svg "$RUNNER_TEMP/activity-graph.svg"
           git checkout --orphan output
-          git rm -rq --cached .
+          git rm -rqf --cached .
           mkdir -p assets
           cp "$RUNNER_TEMP/activity-graph.svg" assets/activity-graph.svg
           git add assets/activity-graph.svg
