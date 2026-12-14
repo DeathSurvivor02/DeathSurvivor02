@@ -1,15 +1,41 @@
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=32&pause=1000&color=60A5FA&center=true&vCenter=true&width=600&lines=Hello!+I'm+Ean;Software+Developer+%7C+Toronto" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=32&pause=1000&color=60A5FA&center=true&vCenter=true&width=600&lines=Hello!+I'm+Ean;Junior+Software+Developer+%7C+Toronto" alt="Typing SVG" />
 </div>
 
 ---
 
 ## About Me
 
-* Based in Toronto
-* Aspiring coder, learning and adapting as I go
-* Currently building full-stack web apps, mobile apps, C#/.NET tools, and developer telemetry bots
-* Exploring TypeScript, C#, Python, Dart/Flutter, and React
+I'm Ean, a Software Engineering Technology (Co-op) student at **Centennial College** in Toronto, graduating **April 2027**. Before Centennial I studied Computer Science and Mathematics at the University of the West Indies, Cave Hill.
+
+I like building things people actually use: desktop tools, REST APIs, full-stack web apps and mobile apps. Most of my projects start from a real problem I've run into at work, at school or in a game I play.
+
+- 🎓 Centennial College, Software Engineering Technology (advanced diploma), April 2027
+- 💼 Open to **junior software developer** roles in Toronto and Waterloo
+- 🔐 Growing interest in cybersecurity (IBM Cybersecurity Analyst cert in progress)
+- 📫 Reach me at **eanbynoe@gmail.com**
+
+---
+
+## Featured Projects
+
+| Project | What it is | Stack |
+|---|---|---|
+| [SiteLine](https://github.com/DeathSurvivor02/siteline) · [demo](https://frontend-opal-nine-81.vercel.app) | Plans and tracks multi-store retail rollouts: desktop client, CSV importer and web dashboard | C#/WPF, PostgreSQL, React |
+| [Valorant-API](https://github.com/DeathSurvivor02/Valorant-API) · [live](https://valorant-api-six.vercel.app) | REST service for player profiles, ranks and match data, with rate limiting | Node.js, Express, Vercel |
+| [Transit Routing Engine](https://github.com/DeathSurvivor02/Transit-Routing-Engine) · [preview](https://web-preview-rose.vercel.app) | Transit route planner using modified A* search on OpenStreetMap (in development) | Dart, Flutter |
+| [Discord Music Bot](https://github.com/DeathSurvivor02/discord_music_bot) + [companion app](https://github.com/DeathSurvivor02/discord_music_app) | Music bot linked to Spotify and YouTube, with a mobile controller | Python, React Native |
+| [Portfolio](https://github.com/DeathSurvivor02/portfolio) · [live](https://portfolio-eta-navy-81.vercel.app) | My personal site | React, Vite |
+
+Also building: a personal dashboard, **Lane Rush** (a 5v5 MOBA on Roblox) and a password manager.
+
+---
+
+## Connect
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-eta-navy-81.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ean-bynoe)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:eanbynoe@gmail.com)
 
 ---
 
