@@ -11,7 +11,7 @@ I'm Ean, a Software Engineering Technology (Co-op) student at **Centennial Colle
 I like building things people actually use: desktop tools, REST APIs, full-stack web apps and mobile apps. Most of my projects start from a real problem I've run into at work, at school or in a game I play.
 
 - 🎓 Centennial College, Software Engineering Technology (advanced diploma), April 2027
-- 💼 Open to **junior software developer** roles in Toronto and Waterloo
+- 💼 Open to **junior software developer** roles
 - 🔐 Growing interest in cybersecurity (IBM Cybersecurity Analyst cert in progress)
 - 📫 Reach me at **eanbynoe@gmail.com**
 
