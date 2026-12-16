@@ -6,7 +6,7 @@
 
 ## About Me
 
-I'm Ean, a Software Engineering Technology (Co-op) student at **Centennial College** in Toronto, graduating **April 2027**. Before Centennial I studied Computer Science and Mathematics at the University of the West Indies, Cave Hill.
+I'm Ean, a Software Engineering Technology student at **Centennial College** in Toronto, graduating **April 2027**. Before Centennial I studied Computer Science and Mathematics at the University of the West Indies, Cave Hill.
 
 I like building things people actually use: desktop tools, REST APIs, full-stack web apps and mobile apps. Most of my projects start from a real problem I've run into at work, at school or in a game I play.
 
